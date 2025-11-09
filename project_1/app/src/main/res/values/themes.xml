@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MySplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#c9d6ff</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_note_lessons</item>
+        <item name="postSplashScreenTheme">@style/Theme.SplashScreenJc</item>
+    </style>
+    <style name="Theme.SplashScreenJc" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

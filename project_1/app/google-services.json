@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "514258545086",
+    "project_id": "notelessonsfiles",
+    "storage_bucket": "notelessonsfiles.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514258545086:android:92bdda22588fea74fe31ef",
+        "android_client_info": {
+          "package_name": "com.example.project_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "514258545086-gd8ebcu1hg15asl1d3jar30f6e3slv7s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAro1AfvOAo9LNgH_gnylxiqbeEYjQhf_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "514258545086-gd8ebcu1hg15asl1d3jar30f6e3slv7s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_color">#dacfff</color>
+    <color name="background_color_Splash_Screen">#c9d6ff</color>
+    <color name="background_color_Splash_Screen_DARK">#ffffff</color>
+    <color name="background_color_Splash_Screen_Text_2">#000000</color>
+    <color name="dark_color">#482163</color>
+    <color name="lightColor">#8338B6</color>
+    <color name="white">#FFFFFF</color>
+    <color name="lavender">#8692f7</color>
+    <color name="black">#000000</color>
+</resources>
